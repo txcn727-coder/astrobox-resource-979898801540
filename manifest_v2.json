@@ -5,11 +5,12 @@
     "name": "ABeta",
     "description": "ABeta 是一款专为小米手环 10 Pro / 9 Pro 设计的极简像素风表盘，内置浅色与深色两套黑白主题。\n\n​整体采用卡片与像素数字结合的布局，把星期、蓝牙状态、三段式时间、步数进度、日期和电量分区分层排布，底部集成了钱包、音乐、手电筒与设置快捷入口，并以拉丝金属旋钮作点缀。既保留了像素风的复古质感，也让抬腕看时间与日常操作更顺手。\n\n​设计理念\n用克制的黑白像素语言做减法，去掉多余装饰，让每一块模块都服务于快速阅读与清晰识别。无论是白天通透的浅色模式，还是夜间低干扰的深色模式，都能保持统一的视觉节奏。\n​\n主题包含\n​LIGHT 浅色主题\n​DARK 深色主题\n\n​适配设备\nCompatible With\n​小米手环 10 Pro\n​小米手环 9 Pro\n\n​TXCN STUDIO\nDesign for Clarity, Built for Control.",
     "preview": [
-      "media/1000008103.png",
-      "media/1000008101.png"
+      "media/1000008101.png",
+      "media/1000011566.webp",
+      "media/1000011706.webp"
     ],
     "icon": "media/1000008096.webp",
-    "cover": "media/1000008102.png",
+    "cover": "media/1000008109.png",
     "author": [
       {
         "name": "txcn",
